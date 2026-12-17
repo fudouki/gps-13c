@@ -13,6 +13,8 @@ def main():
 
     opcio = input("opció escollida: ")
 
+    shit_variable = "😃"
+
     if opcio == "1":
         print(transform.to_upper_case(string))
     elif opcio == "2":
